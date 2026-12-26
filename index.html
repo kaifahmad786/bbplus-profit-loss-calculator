@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusinessBook plus Profit & Loss Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <img src="images.jpg"
+        alt="BusinessBook Logo"
+        class="logo">
+        <h1>BusinessBook plus Calculator</h1>
+        <p>Profit & Loss Calculator</p>
+
+        <label>Purchase Price (₹)</label>
+        <input type="number" id="purchase" placeholder="Enter purchase price">
+
+        <label>Selling Price (₹)</label>
+        <input type="number" id="selling" placeholder="Enter selling price">
+
+        <label>Quantity</label>
+        <input type="number" id="quantity" value="1">
+
+        <button onclick="calculateProfit()">Calculate</button>
+
+        <h2 id="result">Your Result Will Appear Here</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
